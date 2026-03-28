@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic
+pydantic-settings
+playwright
+anthropic
+supabase
+python-multipart
+pillow
+cryptography
+google-api-python-client
+pytube
